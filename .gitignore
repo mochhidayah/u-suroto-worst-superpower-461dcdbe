@@ -1,0 +1,3 @@
+# Worst Superpower forge — local run artefacts stay out of the repo.
+output/
+node_modules/
